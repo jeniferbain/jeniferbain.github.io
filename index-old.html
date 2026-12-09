@@ -78,83 +78,75 @@
 
     <!-- JSON-LD Structured Data: Event + FAQ (Fixed: added startDate/endDate + offer info) -->
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "EducationEvent",
-            "name": "2-Day CRC Risk Adjustment Boot Camp",
-            "description": "Live, 2-day CRC Risk Adjustment Boot Camp to help coders master HCC coding, risk adjustment models, and prepare for the CRC exam.",
-            "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
-            "eventStatus": "https://schema.org/EventScheduled",
-            "isAccessibleForFree": false,
-            "startDate": "2026-05-16",
-            "endDate": "2026-05-17",
-            "location": {
-              "@type": "VirtualLocation",
-              "url": "https://medicodebootcamp.com/"
-            },
-            "organizer": {
-              "@type": "Person",
-              "name": "Jenifer Bain",
-              "url": "https://medicodebootcamp.com/"
-            },
-            "offers": {
-              "@type": "Offer",
-              "price": "297",
-              "priceCurrency": "USD",
-              "url": "https://tally.so/r/Gx65vL",
-              "availability": "https://schema.org/InStock"
-            }
-          },
-          {
-            "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "Is a 2-day boot camp enough to prepare for the CRC exam?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "This boot camp is designed to give you a strong foundation in HCC coding and risk adjustment, plus a clear exam preparation plan. Many students use this as their main prep and then review the materials and practice questions afterward."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Do I need prior coding experience?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Basic familiarity with ICD-10-CM is recommended, but the content is taught in a clear, step-by-step way so newer coders can follow along. If you're unsure, you can contact us to see if this boot camp is a good fit."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Is this training live or self-paced?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "The CRC Boot Camp is delivered live online over two days. If replays are offered, you can access them for a limited time after the event."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Will I receive practice questions?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Yes. You will receive CRC-style practice questions and case-based exercises to help reinforce what you learn and get comfortable with the exam format."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "How do I join the live sessions?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "After you enroll, you'll receive a confirmation email with the schedule, live session link, and instructions for joining on the day of the boot camp."
-                }
-              }
-            ]
-          }
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "EducationEvent",
+      "name": "2-Day CRC Risk Adjustment Boot Camp",
+      "description": "Live, 2-day CRC Risk Adjustment Boot Camp to help coders master HCC coding, risk adjustment models, and prepare for the CRC exam.",
+      "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+      "isAccessibleForFree": false,
+      "startDate": "2026-05-16",
+      "endDate": "2026-05-17",
+      "location": {
+        "@type": "VirtualLocation",
+        "url": "https://medicodebootcamp.com/"
+      },
+      "organizer": {
+        "@type": "Person",
+        "name": "Jenifer Bain",
+        "url": "https://medicodebootcamp.com/"
       }
-    </script>
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is a 2-day boot camp enough to prepare for the CRC exam?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This boot camp is designed to give you a strong foundation in HCC coding and risk adjustment, plus a clear exam preparation plan. Many students use this as their main prep and then review the materials and practice questions afterward."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need prior coding experience?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Basic familiarity with ICD-10-CM is recommended, but the content is taught in a clear, step-by-step way so newer coders can follow along. If you're unsure, you can contact us to see if this boot camp is a good fit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this training live or self-paced?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The CRC Boot Camp is delivered live online over two days. If replays are offered, you can access them for a limited time after the event."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will I receive practice questions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You will receive CRC-style practice questions and case-based exercises to help reinforce what you learn and get comfortable with the exam format."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I join the live sessions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "After you enroll, you'll receive a confirmation email with the schedule, live session link, and instructions for joining on the day of the boot camp."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 
     <!-- Person Schema -->
     <script type="application/ld+json">
@@ -252,6 +244,7 @@
   </head>
 
   <body>
+<aside aria-label="Archived page notice" style="background:#f3eafa;color:#241337;padding:14px 20px;text-align:center"><strong>Archived page:</strong> This past live event is closed. For current training, <a href="/crc-academy.html">visit CRC Academy</a>.</aside>
     <!-- HERO -->
     <header class="hero">
       <div class="container hero-inner">
@@ -270,9 +263,7 @@
           </ul>
 
           <div class="hero-cta">
-            <a href="https://tally.so/r/Gx65vL" class="btn btn-primary" target="_blank" rel="noopener">
-              Enroll in the CRC Boot Camp
-            </a>
+            <a href="/crc-academy.html" class="btn btn-primary" target="_blank" rel="noopener">Explore current CRC Academy training</a>
             <a href="#free-crc-questions" class="btn btn-outline">
               Download Free CRC Practice Questions
             </a>
@@ -473,9 +464,7 @@
 </p>
 
           <div style="margin-top:20px;">
-            <a href="https://tally.so/r/Gx65vL" class="btn btn-primary" target="_blank" rel="noopener">
-              Reserve Your Spot
-            </a>
+            <a href="/crc-academy.html" class="btn btn-primary" target="_blank" rel="noopener">Explore current CRC Academy training</a>
           </div>
 
           <p style="margin-top:10px; font-size:0.95rem; color:#555;">
@@ -660,9 +649,7 @@
         <p style="max-width:650px; margin:0 auto 20px;">
           Join the 2-Day CRC Risk Adjustment Boot Camp and take a focused, practical approach to mastering HCC coding and preparing for the CRC exam.
         </p>
-        <a href="https://tally.so/r/Gx65vL" class="btn btn-primary" target="_blank" rel="noopener">
-          Reserve My Seat Now
-        </a>
+        <a href="/crc-academy.html" class="btn btn-primary" target="_blank" rel="noopener">Explore current CRC Academy training</a>
       </div>
     </section>
 
