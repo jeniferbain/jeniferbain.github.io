@@ -1,0 +1,141 @@
+/* Free CPC workshop: event-first layout. Scope to the two acquisition pages. */
+.webinar{--ink:#281d36;--deep:#26113d;--accent:#7143a4;background:#fdfaff;color:var(--ink)}
+.webinar .shell{max-width:1180px;padding-inline:32px}
+.webinar header{background:#26113d;border-bottom:1px solid #ffffff30}
+.webinar header .brand{color:#fff;font-size:1.2rem;letter-spacing:-.025em}
+.webinar header nav{min-height:66px}
+.webinar header .button{background:transparent;border:1px solid #d8c5ef;color:#fff;min-height:42px}
+.webinar header .button:hover{background:#f5eafc;color:var(--deep)}
+.webinar-stage{position:relative;isolation:isolate;background:linear-gradient(100deg,#26113d 0%,#30144e 47%,#4a2367 78%,#4c2467 100%);color:#fff}
+.webinar-stage::before{content:"";position:absolute;pointer-events:none;inset:0 0 0 40%;z-index:-1;background:linear-gradient(90deg,#30144e 0%,#4a236777 47%,#3a1e58c9 100%),url("./cpc-study-desk.webp") 56% 49%/cover no-repeat;opacity:.65}
+.webinar .webinar-stage .hero{padding-block:68px 74px;gap:clamp(36px,7vw,88px);grid-template-columns:1.16fr .84fr;align-items:center}
+.webinar-stage .hero>div>.tag{display:inline-flex;align-items:center;border:1px solid #e9d5ff80;color:#f2dbff;background:#ffffff11;padding:.38em .76em;border-radius:99px;letter-spacing:.075em;margin:.1em 0 .7em}
+.webinar-stage .hero h1{font-size:clamp(2.8rem,5.5vw,5.2rem);line-height:1;letter-spacing:-.064em;max-width:13ch;margin:.13em 0 .3em;text-wrap:initial}
+.webinar-stage .hero .lead{color:#f3e8ff;max-width:49ch;margin:0;font-size:clamp(1.05rem,2vw,1.22rem);line-height:1.5}
+.webinar-stage .hero-takeaways{list-style:none;padding:0;gap:8px;margin:20px 0 0;color:#fff;font-size:1rem}
+.webinar-stage .hero-takeaways li{display:flex;align-items:baseline;gap:10px}
+.webinar-stage .hero-takeaways li::before{content:"✓";color:#e4bcff;font-weight:850}
+.webinar .registration-card{color:#261739;background:#fff;box-shadow:0 22px 70px #140c26a1;border:1px solid #fff;border-radius:24px;max-width:420px;justify-self:end;width:100%}
+.webinar .registration-details{padding:25px 27px 24px}
+.webinar .registration-details h2{font-size:clamp(1.9rem,4vw,2.55rem)}
+.webinar .registration-details .button{background:#ffd477;color:#251634;font-weight:840;border-radius:10px}
+.webinar .registration-details .button:hover{background:#ffe3a6}
+.webinar .registration-details .fine{color:#4f435e}
+.webinar .host-mini{background:#f3e9fc}
+.workshop-facts{background:#ede0f8;border-bottom:1px solid #e0cee9;color:#4d2d68}
+.workshop-facts .shell{display:flex;justify-content:space-around;gap:12px;padding-block:15px}
+.workshop-facts span{font-weight:720;text-align:center}
+.workshop-facts span+span{border-left:1px solid #cdb5e0;padding-left:16px}
+.webinar .webinar-content{padding-top:48px}
+.webinar .early-photo .hero-visual{border-radius:24px;grid-template-columns:1.13fr 1fr;background:#2e1a45}
+.webinar .early-photo .visual-note{background:linear-gradient(120deg,#2e1a45,#462764);padding:30px 37px}
+.webinar .long-split{border-top:0;background:#f7effc;border-radius:24px;padding:clamp(20px,4vw,45px);margin-top:3px}
+.webinar .long-fit,.webinar .study-plan{padding-block:43px 35px}
+.webinar .long-agenda{border-block:1px solid #e6d8ef;margin-top:20px}
+.webinar .long-reason{margin-top:22px}
+.webinar .teacher{padding:26px 30px}
+.webinar .after-signup{border:1px solid #e8d9f0;background:#f8effd}
+.closing-stage{background:linear-gradient(115deg,#27133e,#502969);color:#fff}
+.webinar .closing-stage .ending{background:none;box-shadow:none;border-radius:0;padding-block:51px}
+.webinar .closing-stage .button{background:#ffd477;color:#251634}
+.webinar .closing-stage .button:hover{background:#ffe3a6}
+.webinar footer{margin:0;background:#26113d;color:#f1e6ff;border-top:1px solid #ffffff24}
+@media(max-width:760px){
+ .webinar .shell{padding-inline:20px}.webinar header .brand{font-size:1.04rem}
+ .webinar .webinar-stage .hero{grid-template-columns:1fr;gap:23px;padding-block:27px 31px}
+ .webinar-stage::before{inset:0;background-position:center,80% 45%;opacity:.25}
+ .webinar-stage .hero h1{font-size:clamp(2.45rem,9vw,4.1rem);max-width:16ch}
+ .webinar-stage .hero-takeaways{margin-top:15px}
+ .webinar .registration-card{max-width:100%;justify-self:stretch}.webinar .registration-details{padding:16px 17px 19px}
+ .workshop-facts .shell{padding-block:12px;font-size:.875rem;gap:5px}
+ .workshop-facts span+span{padding-left:7px}
+ .webinar .webinar-content{padding-top:23px}
+ .webinar .early-photo .hero-visual{display:block}
+ .webinar .early-photo .visual-note{padding:20px}
+ .webinar .long-fit,.webinar .study-plan{padding-block:23px}
+ .webinar .teacher{padding:20px}
+ .webinar .closing-stage .ending{padding-block:37px}
+}
+.webinar .host-mini .new-headshot{object-position:86% 50%}.webinar .portrait-teacher{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px}.portrait-teacher>img{width:100%;height:auto;display:block;border-radius:14px}@media(max-width:760px){.webinar .portrait-teacher{grid-template-columns:1fr;gap:15px}}
+.refined-content .story-split,.refined-content .practice-preview{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,62px);align-items:center;padding-block:40px}.refined-content h2{margin:.25em 0 .45em}.refined-content p.tag{margin:.25em 0}.fit-list,.run-of-show{padding-left:1.25em}.fit-list li,.run-of-show li{padding:8px 0}.fit-list li+li,.run-of-show li+li{border-top:1px solid #dfd2eb}.refined-content .section-photo{border-radius:22px}.plan-panel{border-radius:23px;background:#f0e3fb;padding:clamp(23px,4vw,44px);margin:14px 0}.plan-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;padding-top:14px}.plan-steps article{background:#fff;border:1px solid #e4d6ed;border-radius:15px;padding:19px}.plan-steps h3{margin:.3em 0}.plan-steps article p{margin:.35em 0 0}.plan-step{font-size:.875rem;letter-spacing:.045em;text-transform:uppercase;font-weight:780;color:#663894}.agenda-panel{margin-top:15px}.mid-seat{text-align:center;margin:0 0 13px}.refined-content .practice-preview{margin:19px 0 29px;padding:clamp(23px,4vw,39px);border-radius:22px;background:#2e1845;color:#fff}.practice-preview .tag{color:#e9d2ff}.practice-note{border-left:3px solid #e9d2ff;padding-left:12px;color:#faedff}.logistics-and-faq{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:28px;align-items:start;margin:31px 0 38px}.logistics-and-faq .after-signup,.logistics-and-faq .faq{margin:0;width:100%}.logistics-and-faq .faq{padding:16px 0}.webinar .refined-content .teacher{margin-top:19px}@media(max-width:760px){.refined-content .story-split,.refined-content .practice-preview,.logistics-and-faq,.plan-steps{grid-template-columns:1fr;gap:15px}.refined-content .story-split{padding-block:23px}.refined-content .story-split:first-child>figure,.practice-preview>figure{order:2}.logistics-and-faq{margin-block:24px}.refined-content .practice-preview{padding:21px}}
+/* Editorial rhythm for the long-form sections only. Keeps the hero unchanged. */
+.webinar .refined-content{padding-top:clamp(36px,6vw,75px)}
+.refined-content h2{font-family:Georgia,'Times New Roman',serif;font-weight:500;font-size:clamp(1.95rem,4.25vw,3.35rem);line-height:1.06;letter-spacing:-.042em;text-wrap:balance}
+.refined-content .story-split{padding-block:clamp(26px,5vw,67px);gap:clamp(27px,6.4vw,78px)}
+.refined-content .story-split:first-child{padding-top:0}
+.refined-content .section-photo{border-radius:14px;box-shadow:none}
+.refined-content .plan-panel{position:relative;isolation:isolate;background:#f7f1f9;border-radius:0;margin:clamp(25px,4vw,55px) 0;padding:clamp(35px,6vw,76px) 0}
+.refined-content .plan-panel::before{content:"";position:absolute;inset:0;box-shadow:0 0 0 100vmax #f7f1f9;clip-path:inset(0 -100vmax);z-index:-1}
+.refined-content .plan-panel>div:first-child{max-width:670px}
+.refined-content .plan-panel>div:first-child>p:last-child{font-size:1.11rem;color:#514162}
+.refined-content .plan-steps{gap:clamp(17px,4vw,44px);padding-top:22px}
+.refined-content .plan-steps article{background:transparent;border:0;border-top:1px solid #b49ac8;border-radius:0;padding:17px 0 0}
+.refined-content .plan-steps h3{font-size:1.31rem}
+.refined-content .practice-preview{background:#f5eef8;color:#2d203d;border:0;border-radius:14px;gap:clamp(18px,4vw,55px);margin-bottom:clamp(34px,5vw,64px)}
+.refined-content .practice-preview .tag{color:#623e81}
+.refined-content .practice-note{border-color:#8955aa;color:#493353}
+.webinar .refined-content .portrait-teacher{background:transparent;border-radius:0;border:0;border-block:1px solid #e2d5e9;grid-template-columns:minmax(0,1.27fr) minmax(0,.83fr);padding:clamp(26px,5vw,68px) 0;gap:clamp(25px,6vw,73px);align-items:center;margin:0}
+.refined-content .portrait-teacher>img{border-radius:14px}
+.refined-content .portrait-teacher .lead{color:#473953}
+.refined-content .logistics-and-faq{gap:clamp(30px,7vw,80px);margin:clamp(36px,6vw,70px) 0}
+.webinar .refined-content .after-signup{background:transparent;padding:16px 0 0;border:0;border-radius:0}
+@media(max-width:760px){
+ .webinar .refined-content{padding-top:29px}.refined-content .story-split{padding-block:24px}
+ .refined-content .story-split:first-child{padding-top:0}.refined-content .plan-panel{margin:17px 0 12px;padding-block:31px}
+ .refined-content .plan-steps{gap:19px;padding-top:13px}.refined-content .plan-steps article{padding-top:12px}
+ .webinar .refined-content .portrait-teacher{grid-template-columns:1fr;gap:19px;padding-block:26px;align-items:start}
+ .refined-content .logistics-and-faq{gap:12px;margin-block:25px}.refined-content .logistics-and-faq .faq{padding-top:0}
+}
+/* Workshop-program direction: bold blocks, big photos and a numbered plan. */
+.webinar .workshop-program{padding-top:0;--program-plum:#412361;--program-cream:#fffaf3}
+.workshop-program h2{font-family:system-ui,sans-serif;font-weight:850;font-size:clamp(2rem,4.4vw,3.45rem);line-height:1.02;letter-spacing:-.06em;text-wrap:balance}
+.workshop-program .agenda-panel{margin-top:0;border-block:0;padding-block:clamp(44px,7vw,80px);grid-template-columns:minmax(0,.93fr) minmax(0,1.07fr);gap:clamp(24px,5.4vw,65px)}
+.workshop-program .agenda-panel .section-photo{border-radius:16px;background:#eadcf4;box-shadow:12px 12px 0 #e3cff7}
+.workshop-program .agenda-panel .section-photo img{aspect-ratio:5/4}
+.workshop-program .run-of-show{padding:0;list-style:none;margin-bottom:0}
+.workshop-program .run-of-show li{padding:10px 0;border-top:1px solid #ded2e8}
+.workshop-program .run-of-show strong{color:#452b62}
+.workshop-program .plan-panel{background:var(--program-plum);color:#fff;margin:0;padding:clamp(38px,6vw,70px) 0}
+.workshop-program .plan-panel::before{box-shadow:0 0 0 100vmax var(--program-plum)}
+.workshop-program .plan-panel .tag{color:#e8d0ff}
+.workshop-program .plan-panel>div:first-child>p:last-child{color:#f0e2ff}
+.workshop-program .plan-steps{gap:16px}
+.workshop-program .plan-steps article{background:#fff;color:#271737;padding:19px 21px 23px;border:0;border-radius:11px;min-width:0}
+.workshop-program .plan-step{display:flex;align-items:center;gap:10px;letter-spacing:.02em;text-transform:none;font-weight:720}
+.workshop-program .plan-step b{display:grid;place-items:center;min-width:34px;height:34px;background:#ffd477;color:#322040;border-radius:50%;font-size:1.05rem}
+.workshop-program .plan-steps h3{font-weight:790;margin-top:.68em}
+.workshop-program .audience-feature{padding-block:clamp(36px,7vw,76px);grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
+.workshop-program .audience-feature .section-photo{border-radius:16px}
+.workshop-program .mid-seat{background:#f2e7fc;padding:15px;border-radius:10px;margin:0 0 37px}
+.workshop-program .practice-preview{background:#fff2d5;border-radius:16px;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);margin-top:0}
+.workshop-program .practice-preview .section-photo{border-radius:11px}
+.workshop-program .practice-note{border-color:#c98319}
+.webinar .workshop-program .portrait-teacher{padding:22px;background:#f2e5fc;border:0;border-radius:16px;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(22px,4vw,50px)}
+.workshop-program .portrait-teacher>img{border-radius:11px}
+.workshop-program .logistics-and-faq{margin-bottom:clamp(34px,5vw,65px)}
+@media(max-width:760px){
+ .webinar .workshop-program{padding-top:0}
+ .workshop-program .agenda-panel,.workshop-program .audience-feature,.workshop-program .practice-preview,.webinar .workshop-program .portrait-teacher{grid-template-columns:1fr;gap:19px}
+ .workshop-program .agenda-panel{padding-block:30px 39px}
+ .workshop-program .agenda-panel .section-photo{box-shadow:6px 6px 0 #e3cff7}
+ .workshop-program .plan-panel{padding-block:26px}
+ .workshop-program .plan-steps{gap:10px}
+ .workshop-program .audience-feature{padding-block:33px}
+ .workshop-program .audience-feature .section-photo{order:2}
+ .workshop-program .mid-seat{margin-bottom:25px}
+ .webinar .workshop-program .portrait-teacher{padding:15px}
+}
+.phone-registration{display:none}
+@media(max-width:760px){
+ .webinar-stage{padding:0}
+ .webinar header nav{min-height:53px}
+ .webinar header nav .button{display:none}
+ .webinar .webinar-stage .hero{padding-block:24px 25px}
+ .webinar-stage .hero h1{font-size:clamp(2.05rem,8vw,3.65rem)}
+ .webinar-stage .hero .lead{font-size:1rem}
+ .phone-registration{display:block;margin:15px 0 18px}
+ .phone-registration p{margin:0 0 8px;color:#f7eaff;font-weight:650;font-size:.94rem}
+ .phone-registration .button{width:100%;background:#ffd477;color:#251634;font-weight:840;min-height:49px}
+ .phone-registration .button:hover{background:#ffe3a6}
+ .webinar-stage .hero-takeaways{gap:5px}
+}
