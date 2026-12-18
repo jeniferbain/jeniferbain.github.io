@@ -1,0 +1,36 @@
+/* Editorial layout for the two CPC workshop programs, below the hero only. */
+.webinar .workshop-program{--panel:#f4eaf8;--line:#ded1e8;--paper:#fff;--story-gap:clamp(2rem,6vw,5.5rem);--story-pad:clamp(3.5rem,7.5vw,6.75rem)}
+.webinar .workshop-program h2{font-size:clamp(2rem,4.1vw,3.2rem);line-height:1.1;letter-spacing:-.046em;margin:.32em 0 .63em;overflow-wrap:anywhere}
+.webinar .workshop-program :is(p,li){line-height:1.65}
+.webinar .workshop-program .tag{letter-spacing:.1em;font-size:.78rem}
+.webinar .workshop-program :is(.agenda-panel,.audience-feature,.practice-preview,.portrait-teacher){display:grid;align-items:center;gap:var(--story-gap)}
+.webinar .workshop-program :is(.agenda-panel,.audience-feature,.practice-preview,.portrait-teacher)>*{min-width:0}
+.webinar .workshop-program :is(.agenda-panel,.audience-feature){padding-block:var(--story-pad);grid-template-columns:repeat(2,minmax(0,1fr))}
+.webinar .workshop-program .agenda-panel>div>p:not(.tag){font-size:clamp(1.04rem,1.35vw,1.18rem);max-width:43ch;color:#453353;margin-bottom:1.45rem}
+.webinar .workshop-program .section-photo{margin:0;overflow:hidden;border-radius:1.3rem;box-shadow:0 18px 38px #321a4f22;background:#eee0f4}
+.webinar .workshop-program .section-photo img{display:block;width:100%;height:auto;max-width:100%;aspect-ratio:auto;object-fit:contain}
+.webinar .workshop-program .run-of-show{counter-reset:agenda}
+.webinar .workshop-program .run-of-show li{counter-increment:agenda;position:relative;padding:11px 0 11px 2.4rem}
+.webinar .workshop-program .run-of-show li::before{content:counter(agenda);position:absolute;left:0;top:.8rem;border-radius:50%;width:1.55rem;height:1.55rem;display:grid;place-items:center;background:#efe2f5;color:#513167;font-size:.82rem;font-weight:800;line-height:1}
+.webinar .workshop-program .plan-panel{padding-block:clamp(3.4rem,6vw,5.4rem)}
+.webinar .workshop-program .plan-steps{gap:clamp(.8rem,2vw,1.45rem)}
+.webinar .workshop-program .plan-steps article{padding:clamp(1rem,2.5vw,1.65rem);border-radius:1rem}
+.webinar .workshop-program .mid-seat{background:transparent;border-block:1px solid var(--line);border-radius:0;padding:1.35rem 0;margin:0 0 clamp(2.35rem,5vw,4.5rem)}
+.webinar .workshop-program .practice-preview{grid-template-columns:minmax(0,1.03fr) minmax(0,.97fr);grid-template-areas:"copy photo";padding:clamp(1.35rem,4vw,3.4rem);margin-bottom:clamp(2.6rem,6vw,5.5rem);background:#fbefd8;border-radius:1.5rem}
+.webinar .workshop-program .practice-preview>div{grid-area:copy}
+.webinar .workshop-program .practice-preview>figure{grid-area:photo;order:0}
+.webinar .workshop-program .practice-note{background:#fff8e8;padding:.8rem 1rem;border-radius:.45rem}
+.webinar .workshop-program .portrait-teacher{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);padding:clamp(1.35rem,4vw,3.4rem);border-radius:1.5rem;background:var(--panel)}
+.webinar .workshop-program .portrait-teacher>img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain;border-radius:1rem}
+.webinar .workshop-program .logistics-and-faq{gap:clamp(1.3rem,4vw,3.5rem);margin-block:clamp(2.7rem,6vw,5.6rem)}
+.webinar .workshop-program :is(.after-signup,.faq){background:var(--paper);padding:clamp(1.1rem,3vw,2rem);border:1px solid var(--line);border-radius:1.15rem;min-width:0}
+@media(max-width:760px){
+ .webinar .workshop-program{--story-gap:1.35rem;--story-pad:2.5rem}
+ .webinar .workshop-program h2{font-size:clamp(1.78rem,7.4vw,2.6rem)}
+ .webinar .workshop-program :is(.agenda-panel,.audience-feature,.practice-preview,.portrait-teacher,.logistics-and-faq){grid-template-columns:minmax(0,1fr);gap:1.3rem}
+ .webinar .workshop-program :is(.agenda-panel,.audience-feature)>.section-photo,.webinar .workshop-program .portrait-teacher>img{order:2}
+ .webinar .workshop-program .practice-preview{grid-template-areas:"copy" "photo";padding:1.15rem}
+ .webinar .workshop-program .portrait-teacher{padding:1.15rem}
+ .webinar .workshop-program .section-photo{border-radius:1rem;box-shadow:0 8px 20px #321a4f19}
+ .webinar .workshop-program .mid-seat{margin-bottom:2.3rem}
+}
